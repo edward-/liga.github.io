@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Noticias — Liga de Patinaje de Casanare</title>
+<meta name="description" content="Noticias y reportajes de la Liga de Patinaje de Casanare: válidas nacionales, mundiales, infraestructura y comunidad." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Fraunces:ital,wght@0,300;0,400;1,300;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="noticias.css" />
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="group">
+      <span><span class="pulse"></span>Sala de redacción · Activa</span>
+      <span>Yopal · Casanare · Colombia</span>
+    </div>
+    <div class="group">
+      <span>Tel · 312 359 1229</span>
+      <span>ligapatinajecasanare@gmail.com</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-liga.jpg" alt="Liga de Patinaje de Casanare" />
+      <span class="b-text">
+        <strong>LIGA DE PATINAJE</strong>
+        <span>Casanare · Desde 1997</span>
+      </span>
+    </a>
+    <nav><ul>
+      <li><a href="index.html#liga">La Liga</a></li>
+      <li><a href="index.html#modalidades">Modalidades</a></li>
+      <li><a href="index.html#patinodromo">Patinódromo</a></li>
+      <li><a href="index.html#atletas">Atletas</a></li>
+      <li><a href="index.html#eventos">Eventos</a></li>
+      <li><a href="noticias.html" class="active">Noticias</a></li>
+    </ul></nav>
+    <div class="cta">
+      <a href="index.html" class="btn btn-ghost">← Volver</a>
+      <a href="#newsletter" class="btn btn-dark">Suscribirme <span class="arrow">↗</span></a>
+    </div>
+  </div>
+</header>
+
+<!-- NEWS HERO -->
+<section class="news-hero">
+  <div class="wrap">
+    <div class="meta-row">
+      <span>N.º 09 — Sala de prensa</span>
+      <span>Edición · Mayo 2026</span>
+      <span>26 reportajes activos</span>
+    </div>
+    <h1>
+      Diario<br/>
+      <span class="ital">de la</span> <span class="red">liga.</span>
+    </h1>
+    <div class="sub">
+      <p>Resultados, convocatorias, infraestructura, comunidad. Aquí seguimos el día a día del patinaje casanareño y las historias que ocurren sobre ruedas, dentro y fuera del Patinódromo Pedro Antonio Socha.</p>
+      <div class="toc">
+        <a href="#categoria-todas" data-filter="todas">Todas</a>
+        <a href="#categoria-velocidad" data-filter="velocidad">Velocidad</a>
+        <a href="#categoria-mundial" data-filter="mundial">Mundial</a>
+        <a href="#categoria-comunidad" data-filter="comunidad">Comunidad</a>
+        <a href="#categoria-infraestructura" data-filter="infraestructura">Infraestructura</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED -->
+<section class="featured" id="n1">
+  <div class="wrap">
+    <div class="label">Portada · Edición de mayo</div>
+    <div class="featured-grid">
+      <div class="featured-img" aria-hidden="true">
+        <span class="pin">Destacada</span>
+        <span class="number">01</span>
+        <span class="ph">[ Cobertura · Manizales 2026 ]</span>
+      </div>
+      <div class="featured-text">
+        <span class="cat">Velocidad · 28 marzo 2026 · Manizales</span>
+        <h2>Viviana González <span class="ital">conquista</span> la plata en los 1.000 m pista.</h2>
+        <p class="lede">La integrante del Club Yopal YTS subió al podio en la Sexta Válida Nacional Interclubes Puntuable de Patinaje y se convierte en una de las cartas más fuertes de Casanare para los próximos procesos de selección nacional rumbo a las competencias internacionales.</p>
+        <p>El evento, realizado en Manizales, congregó a clubes de todo el país y es uno de los compases clave del calendario de la Federación Colombiana de Patinaje. La presea de Viviana se suma a un año particularmente exitoso para el departamento, que en 2025 ya había celebrado el oro de Paula Mogollón en Guarne y el bronce internacional en Italia.</p>
+        <p>Desde el Patinódromo Pedro Antonio Socha, el cuerpo técnico de la Liga ha confirmado que la patinadora continuará su preparación apuntando a la consolidación dentro de la Selección Colombia.</p>
+
+        <div class="byline">
+          <div class="author"><div class="av">LP</div>Liga · Sala de prensa</div>
+          <div class="tags"><span>Pista</span><span>1.000 m</span><span>Plata</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FILTERS -->
+<section class="filters">
+  <div class="wrap">
+    <div class="filter-list" id="filters">
+      <button class="is-active" data-cat="todas">Todas <span class="count">06</span></button>
+      <button data-cat="velocidad">Velocidad <span class="count">02</span></button>
+      <button data-cat="mundial">Mundial <span class="count">01</span></button>
+      <button data-cat="comunidad">Comunidad <span class="count">01</span></button>
+      <button data-cat="infraestructura">Infraestructura <span class="count">01</span></button>
+      <button data-cat="evento">Eventos <span class="count">01</span></button>
+    </div>
+    <div class="right">Ordenar por · Más recientes</div>
+  </div>
+</section>
+
+<!-- ARTICLES -->
+<section class="articles" id="lista">
+  <div class="wrap">
+
+    <!-- 2 -->
+    <article class="article-card" data-cat="mundial" id="n2">
+      <div class="date"><span>Septiembre</span><strong>15</strong><span>2025</span></div>
+      <div class="body">
+        <div class="meta-row">
+          <span class="cat-tag red">Mundial</span>
+          <span>Selección Colombia</span>
+          <span>Beidaihe · China</span>
+        </div>
+        <h3><a href="#n2">Quinta convocatoria de Kevin Lenis al equipo nacional para el Mundial 2025 en China.</a></h3>
+        <p>El fondista yopaleño viajó a Beidaihe con la Selección Colombia. Especialista en pruebas de resistencia (10.000 m puntos y 15.000 m eliminación), Lenis acumula con esta su quinta convocatoria al equipo nacional, consolidándose como el máximo referente histórico del patinaje casanareño.</p>
+        <a class="read" href="#n2">Leer reportaje completo ↗</a>
+      </div>
+      <div class="thumb red">
+        <span class="num-tag">02</span>
+        <span class="ph">[ Beidaihe · China ]</span>
+      </div>
+    </article>
+
+    <!-- 3 -->
+    <article class="article-card" data-cat="comunidad" id="n3">
+      <div class="date"><span>Agosto</span><strong>22</strong><span>2025</span></div>
+      <div class="body">
+        <div class="meta-row">
+          <span class="cat-tag green">Comunidad</span>
+          <span>Patiyopal</span>
+          <span>Homenaje</span>
+        </div>
+        <h3><a href="#n3">Velatón en el patinódromo en homenaje <span class="ital">a</span> Lauren Salomé Rodríguez Mendoza.</a></h3>
+        <p>La comunidad patinable casanareña se unió en una jornada de luto y solidaridad por la joven patinadora de la Escuela Patín Yopal. La Liga declaró día de luto y la Copa Tres Pistas “Casanare Inolvidable” se convirtió en homenaje a su memoria.</p>
+        <a class="read" href="#n3">Ver cobertura ↗</a>
+      </div>
+      <div class="thumb cream">
+        <span class="num-tag">03</span>
+        <span class="ph">[ Patinódromo P. A. Socha ]</span>
+      </div>
+    </article>
+
+    <!-- 4 -->
+    <article class="article-card" data-cat="evento" id="n4">
+      <div class="date"><span>Agosto</span><strong>18</strong><span>2025</span></div>
+      <div class="body">
+        <div class="meta-row">
+          <span class="cat-tag">Evento</span>
+          <span>Copa Tres Pistas</span>
+          <span>300+ deportistas</span>
+        </div>
+        <h3><a href="#n4">“Casanare Inolvidable”: Yopal recibe la edición 2025 de la Copa Tres Pistas.</a></h3>
+        <p>Tres días de competencia en el Patinódromo Pedro Antonio Socha y el Complejo Deportivo El Hobo, con presencia de Casanare, Meta, Boyacá y Arauca en pruebas de pista, ruta y maratón. La final del circuito llegó en octubre a Nobsa con 700 deportistas de cinco departamentos.</p>
+        <a class="read" href="#n4">Ver crónica del evento ↗</a>
+      </div>
+      <div class="thumb dark">
+        <span class="num-tag">04</span>
+        <span class="ph">[ Yopal · Nobsa ]</span>
+      </div>
+    </article>
+
+    <!-- 5 -->
+    <article class="article-card" data-cat="velocidad" id="n5">
+      <div class="date"><span>Abril</span><strong>27</strong><span>2025</span></div>
+      <div class="body">
+        <div class="meta-row">
+          <span class="cat-tag gold">Velocidad</span>
+          <span>Italia</span>
+          <span>Bronce mundial</span>
+        </div>
+        <h3><a href="#n5">Paula Mogollón <span class="ital">obtiene</span> bronce en la Venice Land Roller Cup en Italia.</a></h3>
+        <p>La integrante del Club Yopal Team Skate se ubica entre las tres mejores del mundo en categoría prejuvenil, semanas después de coronarse oro en One Lap durante la V Válida Nacional Interclubes en Guarne, Antioquia, frente a 136 clubes de 23 departamentos y 7 países invitados.</p>
+        <a class="read" href="#n5">Leer historia ↗</a>
+      </div>
+      <div class="thumb gold">
+        <span class="num-tag">05</span>
+        <span class="ph">[ Venecia · Italia ]</span>
+      </div>
+    </article>
+
+    <!-- 6 -->
+    <article class="article-card" data-cat="infraestructura" id="n6">
+      <div class="date"><span>Junio</span><strong>10</strong><span>2023</span></div>
+      <div class="body">
+        <div class="meta-row">
+          <span class="cat-tag">Infraestructura</span>
+          <span>SAYOP S.A.S. E.S.P.</span>
+          <span>Yopal</span>
+        </div>
+        <h3><a href="#n6">Modernización del alumbrado público <span class="ital">junto al</span> patinódromo de Yopal.</a></h3>
+        <p>El proyecto incluyó 2 kilómetros de redes de baja tensión, 77 luminarias y 54 postes metálicos en el pasaje peatonal de la calle 13C, mejorando seguridad y visibilidad para los deportistas y transeúntes en el corredor que comunica con el parque El Resurgimiento.</p>
+        <a class="read" href="#n6">Ver detalles del proyecto ↗</a>
+      </div>
+      <div class="thumb purple">
+        <span class="num-tag">06</span>
+        <span class="ph">[ Pasaje peatonal · 13C ]</span>
+      </div>
+    </article>
+
+    <!-- 7 -->
+    <article class="article-card" data-cat="velocidad" id="n7">
+      <div class="date"><span>Marzo</span><strong>05</strong><span>2024</span></div>
+      <div class="body">
+        <div class="meta-row">
+          <span class="cat-tag green">Selección</span>
+          <span>Patiyopal</span>
+          <span>World Roller Games</span>
+        </div>
+        <h3><a href="#n7">Nicolás Navarro <span class="ital">representa</span> a Colombia en los World Roller Games de Barcelona.</a></h3>
+        <p>El patinador del barrio San Jorge II de Yopal, formado en la escuela Patiyopal desde los ocho años, se convierte en uno de los deportistas más jóvenes del departamento en alcanzar una experiencia internacional. Su historia fue destacada por el Ministerio del Deporte de Colombia.</p>
+        <a class="read" href="#n7">Leer perfil ↗</a>
+      </div>
+      <div class="thumb green">
+        <span class="num-tag">07</span>
+        <span class="ph">[ Barcelona · España ]</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- PAGINATION -->
+<section class="pagination">
+  <div class="wrap" style="display:flex;justify-content:space-between;align-items:center;width:100%">
+    <button class="arrow-btn">← Anterior</button>
+    <div class="nums">
+      <button class="is-active">1</button>
+      <button>2</button>
+      <button>3</button>
+      <button>···</button>
+      <button>5</button>
+    </div>
+    <button class="arrow-btn">Siguiente →</button>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter" id="newsletter">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow" style="color:rgba(255,255,255,.7);margin-bottom:18px"><span class="dot" style="background:var(--gold)"></span>Boletín mensual</div>
+      <h2>Recibe la <span class="ital">crónica</span><br/>de la Liga.</h2>
+    </div>
+    <div>
+      <form class="nl-form" onsubmit="event.preventDefault();this.querySelector('button').textContent='Suscrito ✓'">
+        <input type="email" placeholder="tu@correo.com" required />
+        <button type="submit">Suscribirme</button>
+      </form>
+      <p>Convocatorias, resultados y vida del patinódromo, una vez al mes. Sin ruido.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo-row">
+          <img src="assets/logo-liga.jpg" alt="Logo" />
+          <strong>LIGA DE PATINAJE<br/>DE CASANARE</strong>
+        </div>
+        <p>Organismo rector del patinaje en el departamento de Casanare. Afiliada a la Federación Colombiana de Patinaje (Fedepatín). Desde 1997.</p>
+      </div>
+
+      <div>
+        <h5>Navegación</h5>
+        <ul>
+          <li><a href="index.html#liga">La Liga</a></li>
+          <li><a href="index.html#modalidades">Modalidades</a></li>
+          <li><a href="index.html#patinodromo">Patinódromo</a></li>
+          <li><a href="index.html#atletas">Atletas</a></li>
+          <li><a href="index.html#eventos">Logros</a></li>
+          <li><a href="noticias.html">Noticias</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Contacto</h5>
+        <ul>
+          <li>Patinódromo de Yopal · Of. 202</li>
+          <li>Marginal de la Selva</li>
+          <li>Yopal · Casanare</li>
+          <li>Tel · 312 359 1229</li>
+          <li><a href="mailto:ligapatinajecasanare@gmail.com">ligapatinajecasanare@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Redes</h5>
+        <ul>
+          <li><a href="#">Facebook · @ligapatincasanare</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">Fedepatín</a></li>
+          <li><a href="#">Indercas</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-base">
+      <span>© 2026 Liga de Patinaje de Casanare · Todos los derechos reservados</span>
+      <div class="stripes" aria-hidden="true">
+        <span title="Verde llanero"></span>
+        <span title="Sol/estrella"></span>
+        <span title="Carmesí"></span>
+      </div>
+      <span>Yopal · Casanare · Colombia</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Filtros simples por categoría
+  const buttons = document.querySelectorAll('#filters button');
+  const cards = document.querySelectorAll('.article-card');
+  buttons.forEach(b => b.addEventListener('click', () => {
+    buttons.forEach(x => x.classList.remove('is-active'));
+    b.classList.add('is-active');
+    const cat = b.dataset.cat;
+    cards.forEach(c => {
+      if (cat === 'todas' || c.dataset.cat === cat) {
+        c.style.display = '';
+      } else {
+        c.style.display = 'none';
+      }
+    });
+  }));
+  // TOC anchors map to filters
+  document.querySelectorAll('.toc a[data-filter]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const target = document.querySelector(`#filters button[data-cat="${a.dataset.filter}"]`);
+      if (target) target.click();
+      const lista = document.getElementById('lista');
+      const y = lista.getBoundingClientRect().top + window.pageYOffset - 100;
+      window.scrollTo({top:y, behavior:'smooth'});
+    });
+  });
+</script>
+
+</body>
+</html>
